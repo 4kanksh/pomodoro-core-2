@@ -1,0 +1,63 @@
+{
+  "lblTimer": {
+    "type": "label",
+    "value": "Timer"
+  },
+  "focusMin": {
+    "type": "textbox",
+    "value": "25",
+    "text": "Focus (minutes, 1-600)"
+  },
+  "shortMin": {
+    "type": "textbox",
+    "value": "5",
+    "text": "Break (minutes, 1-60)"
+  },
+  "lblSound": {
+    "type": "label",
+    "value": "Sound"
+  },
+  "tick": {
+    "type": "dropdown",
+    "value": 0,
+    "items": [
+      "Clock",
+      "Blinker",
+      "Off"
+    ],
+    "text": "Ticking"
+  },
+  "atomPulse": {
+    "type": "dropdown",
+    "value": 0,
+    "items": [
+      "On",
+      "Off"
+    ],
+    "text": "Tick animation (each second)"
+  },
+  "volume": {
+    "type": "slider",
+    "value": 50,
+    "min": 0,
+    "max": 100,
+    "step": 10,
+    "text": "Volume"
+  },
+  "lblLook": {
+    "type": "label",
+    "value": "Look"
+  },
+  "color": {
+    "type": "dropdown",
+    "value": 0,
+    "items": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Orange",
+      "Red"
+    ],
+    "text": "Color"
+  }
+}

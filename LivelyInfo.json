@@ -1,0 +1,23 @@
+{
+  "AppVersion": "2.2.1.0",
+  "Title": "Pomodoro Core 2",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": "preview.gif",
+  "Desc": "A Pomodoro focus timer built as a plasma core: it charges while you work, cools in the breaks and pulses with every tick.",
+  "Author": "Alice",
+  "License": null,
+  "Contact": null,
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "",
+  "IsAbsolutePath": false,
+  "Id": "pomodoro-core-2",
+  "Tags": [
+    "pomodoro",
+    "timer",
+    "productivity",
+    "sci-fi",
+    "interactive"
+  ],
+  "Version": 1
+}
