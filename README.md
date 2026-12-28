@@ -1,5 +1,7 @@
 # Pomodoro Core Plus
 
+**[Open the timer in your browser](https://pomodoro-core-plus.vercel.app)**, with nothing to install.
+
 ![A demo of the timer: a focus session charges the core, then the settings panel opens on the right to change the focus length, ticking sound, tick animation and color, and to start a countdown to 17:30](docs/demo.gif)
 
 A Pomodoro timer built as a plasma core. It charges while you focus, cools during breaks and pulses with every second. Use it as a live wallpaper with [Lively Wallpaper](https://github.com/rocksdanister/lively) on Windows, or open it in any modern browser.
@@ -30,7 +32,9 @@ This is a modified version of [Pomodoro Core](https://livelywallpaper.net/wallpa
 
 ### In a browser
 
-You don't need to install anything, but GitHub only shows the code when you click `index.html`, so download it first:
+Go to **[pomodoro-core-plus.vercel.app](https://pomodoro-core-plus.vercel.app)**.
+
+To keep your own offline copy instead:
 
 1. [Download the ZIP](https://github.com/4kanksh/pomodoro-core-plus/archive/refs/heads/main.zip) and extract it.
 2. Double-click `index.html` in the extracted folder. It opens in your default browser and works offline.
