@@ -1,6 +1,6 @@
 {
   "AppVersion": "2.2.1.0",
-  "Title": "Pomodoro Core Lively",
+  "Title": "Pomodoro Core Plus",
   "Thumbnail": "thumbnail.jpg",
   "Preview": "preview.gif",
   "Desc": "A Pomodoro focus timer built as a plasma core: it charges while you work, cools in the breaks and pulses with every tick.",
@@ -11,7 +11,7 @@
   "FileName": "index.html",
   "Arguments": "",
   "IsAbsolutePath": false,
-  "Id": "pomodoro-core-lively",
+  "Id": "pomodoro-core-plus",
   "Tags": [
     "pomodoro",
     "timer",
