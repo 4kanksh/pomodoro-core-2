@@ -1,4 +1,4 @@
-# Pomodoro Core 2
+# Pomodoro Core Lively
 
 ![A 25-minute focus session in time-lapse: the core charges up, the alarm rings, and the break begins to cool it down](docs/demo.gif)
 
@@ -23,8 +23,8 @@ A Pomodoro timer built as a plasma core. It charges while you focus, cools durin
 Clone the repository:
 
 ```sh
-git clone https://github.com/4kanksh/pomodoro-core-2.git
-cd pomodoro-core-2
+git clone https://github.com/4kanksh/pomodoro-core-lively.git
+cd pomodoro-core-lively
 ```
 
 ### In a browser
@@ -37,10 +37,10 @@ Open `index.html`. There is nothing to build or install.
 2. Pack the wallpaper files into a zip:
 
    ```sh
-   git archive --format=zip --output=pomodoro-core-2.zip HEAD index.html LivelyInfo.json LivelyProperties.json preview.gif thumbnail.jpg
+   git archive --format=zip --output=pomodoro-core-lively.zip HEAD index.html LivelyInfo.json LivelyProperties.json preview.gif thumbnail.jpg
    ```
 
-3. Drag `pomodoro-core-2.zip` into the Lively window, then select **Pomodoro Core 2** in your library.
+3. Drag `pomodoro-core-lively.zip` into the Lively window, then select **Pomodoro Core Lively** in your library.
 
 ## Controls
 
